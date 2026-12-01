@@ -10,7 +10,7 @@
 
     <properties>
         <java.version>17</java.version>
-        <keycloak.version>26.8.1</keycloak.version>
+        <keycloak.version>26.8.2</keycloak.version>
     </properties>
 
     <dependencies>
